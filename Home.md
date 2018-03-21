@@ -9,6 +9,14 @@ int randomNum;
 randomNum = ThreadLocalRandom.current().nextInt(10, 30 + 1);
 ```
 
+Solution 2
+```java
+import java.util.Random;
+//--
+Random randomGenerator = new Random();
+System.out.println(randomGenerator.nextInt(100));
+```
+
 ### Convert String to int
 
 ```java

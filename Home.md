@@ -1,5 +1,6 @@
 ## Some notes and tips durring this java works
-
+### Reindent in VS
+<kbd>Ctrl</kbd><kbd>k</kbd><kbd>Ctrl</kbd><kbd>f</kbd>
 ### Random Numbers:
 ```java
 import java.util.concurrent.ThreadLocalRandom;
